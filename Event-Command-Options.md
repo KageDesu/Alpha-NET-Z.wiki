@@ -1,6 +1,6 @@
 ⚠️ **Information actual for version 0.2 and above**  
 
-If you want that certain event command (line) can be **executed** only for certain player, actor or game master, you can setup event command starting rules (options) using `Command Options` plugin command _(MZ only)_ or special comment command _(MZ and MV)_.  
+If you want that certain event command (line) can be **executed** only for certain player (don't matter who starts event), actor or game master, you can setup event command starting rules (options) using `Command Options` plugin command _(MZ only)_ or special comment command _(MZ and MV)_.  
 
 PIC_3
 
@@ -27,7 +27,50 @@ PIC_4
 
 ### Comment commands (alternative)   
 
+Alternative way to setup event command options is using `special comment command`  
+
+PIC_5  
+
+**Command:** `N`  
+**Arguments:**  
+Selector (who can start):
+- all
+- master
+- !master
+- forActors ID, ID, ID...
+- !forActors ID, ID, ID...
+- !me
+
+Scope: _(by default is same map)_ 
+- world  
+
+Execute Mode: _(by default is Auto)_
+- virtual
+- common
+
+Example: `N all virtual`, `N !me world common`, `N forActors 1, 3`
+
+(For examples see map `Events_via_NetComments` in Alpha NET Z Demo Project)   
+
+
 
 ### Local Actor Selector Mode  
 
+⚠️ Use this command responsibly or it's can break game :)  
+
+Comment commands: `N localActor`, `N localActor end`  
+
+PIC_8
+In events commands where you should select certain actor _(like Change HP, Change Level, Change Skill, Change Class, etc...)_ you can set `Local Actor` mode that mean's - not matter what Actor (ID) you select in command, changes will be applied to current player (who starts event) Actor.  
+
+⚠️ If event command have selector `Entire Party`, don't use `N localActor`, select `Entire Party` - it's will affects in same way  
+PIC_9
+
+If only certain Actor select, then use `N localActor` and better after command use `N localActor end`
+PIC_7
+
+
+Example: Change name for current player Actor _(don't matter what Actor player choose before)  _
+
+PIC_6
 
