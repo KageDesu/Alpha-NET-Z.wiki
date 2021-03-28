@@ -2,12 +2,12 @@
 
 If you want that certain event command (line) can be **executed** only for certain player (don't matter who starts event), actor or game master, you can setup event command starting rules (options) using `Command Options` plugin command _(MZ only)_ or special comment command _(MZ and MV)_.  
 
-PIC_3
+![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/3.png)
 
 ⚠️ `Command Options` plugin command or special comment should be **above** event command to which it is applied!  
 
 (Example: we want gain gold for all players)
-PIC_4
+![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/4.png)
 
 
 ***
@@ -27,9 +27,9 @@ PIC_4
 
 ### Comment commands (alternative)   
 
-Alternative way to setup event command options is using `special comment command`  
+Alternative way to setup event command options is using `special comment command`   
 
-PIC_5  
+![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/5.png)   
 
 **Command:** `N`  
 **Arguments:**  
@@ -58,19 +58,22 @@ Example: `N all virtual`, `N !me world common`, `N forActors 1, 3`
 
 ⚠️ Use this command responsibly or it's can break game :)  
 
-Comment commands: `N localActor`, `N localActor end`  
+Comment commands: `N localActor`, `N localActor end`   
 
-PIC_8
+![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/8.png)  
 In events commands where you should select certain actor _(like Change HP, Change Level, Change Skill, Change Class, etc...)_ you can set `Local Actor` mode that mean's - not matter what Actor (ID) you select in command, changes will be applied to current player (who starts event) Actor.  
 
-⚠️ If event command have selector `Entire Party`, don't use `N localActor`, select `Entire Party` - it's will affects in same way  
-PIC_9
+⚠️ If event command have selector `Entire Party`, don't use `N localActor`, select `Entire Party` - it's will affects in same way   
+![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/9.png)  
 
-If only certain Actor select, then use `N localActor` and better after command use `N localActor end`
-PIC_7
+If only certain Actor select, then use `N localActor` and better after command use `N localActor end`  
+![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/7.png)  
 
 
-Example: Change name for current player Actor _(don't matter what Actor player choose before)  _
+Example: Change name for current player Actor _(don't matter what Actor player choose before)_   
 
-PIC_6
+![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/6.png)  
+
+
+
 
