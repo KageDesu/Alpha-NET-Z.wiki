@@ -1,1 +1,1 @@
-⚠️ **Shared events not implemented in version 0.2**  
+⚠️ **Shared events not implemented yet, please wait for plugin update**  
