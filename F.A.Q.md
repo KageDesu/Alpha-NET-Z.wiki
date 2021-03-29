@@ -54,7 +54,7 @@
 
 **I have more questions!**
 
-- Welcome to (Discord server)[https://kdworkshop.net/discord-server/]
+- Welcome to [Discord server](https://kdworkshop.net/discord-server/)  
 
 ***
 
