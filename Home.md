@@ -1,5 +1,3 @@
-TODO
-
 ### Welcome
 
 What is this plugin and what can it do? -> Read [F.A.Q]()
@@ -28,7 +26,7 @@ Read this topics for know more about events control in Alpha NET Z
 
 ### Battles
 
-How manage battles in multiplayer game -> [read this]()
+How manage battles in multiplayer game -> [read this](https://github.com/KageDesu/Alpha-NET-Z/wiki/Battles-guide)
 
 
 ***
