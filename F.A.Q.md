@@ -1,5 +1,5 @@
-⚠️ F.A.Q. still not complete...
-
+⚠️ F.A.Q. still not complete...  
+⚠️ Plugin still in Beta many things can be changed and added in future...
 
 ***
 
@@ -14,7 +14,7 @@
 
 **Can I create MMO game like World of Warcraft with this plugin?**
 
-- No, only p2p and session multiplayer games with matchmaking `(like PUBG, Dota 2, CS:GO)`
+- No, only p2p and session multiplayer games with matchmaking _(like PUBG, Dota 2, CS:GO)_
 
 **Can I create mobile multiplayer game?**
 
@@ -50,7 +50,7 @@
 
 **Can I create cutscenes in multiplayer game?**
 
-- Yes, read about (shared events)[https://github.com/KageDesu/Alpha-NET-Z/wiki/Shared-Events]  
+- Yes, read about [shared events](https://github.com/KageDesu/Alpha-NET-Z/wiki/Shared-Events)  
 
 **I have more questions!**
 
