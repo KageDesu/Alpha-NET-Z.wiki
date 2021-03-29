@@ -1,6 +1,6 @@
 ⚠️ Information actual for version 0.2 and above
 
-PIC_13
+![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/13.png)
 
 For enter in multiplayer, select "Network" in title menu  
 
@@ -10,7 +10,7 @@ For enter in multiplayer, select "Network" in title menu
 -Join Random Room
 -Settings
 
-PIC_14
+![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/14.png)
 
 ### Start and connect
 
