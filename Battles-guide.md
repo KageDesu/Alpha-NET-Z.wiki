@@ -7,11 +7,11 @@ For allow another players join battle you should create **Shared battle**. You c
 
 For allow other players join battle, you should call plugin command `Set Shared Battle` before **Battle Processing** event command and specify battle unique ID.  
 
-PIC_12
+https://github.com/KageDesu/TestRepo/blob/master/netzwiki/12.png
 
 ### Examples
 
-PIC_11
+https://github.com/KageDesu/TestRepo/blob/master/netzwiki/11.png
 
 Open map **Tests\Battle** in Demo Project for check battle examples  
 
