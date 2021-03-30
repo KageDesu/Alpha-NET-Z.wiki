@@ -1,1 +1,55 @@
-#TODO:
+⚠️ Information actual for version 0.2 and above
+
+### Main
+
+Parameter `Connection`
+
+![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/15.png)  
+
+If you don't have own dedicated server, don't change this parameter. Default IP is 195.161.41.20 - it's public ANET dedicated server  
+
+If you start dedicated server, you can choose *localhost* from list or type your IP. Also type your Port, if you using another one. Default port is 3034
+
+
+***
+
+
+### Players Settings
+
+![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/20.png)  
+
+Parameter `Actors` (default [1, 2, 3, 4])  
+
+This is default actors (from Database) for each player in multiplayer game. Actors count equal is maximum players that can join game room.  
+
+Parameter `Actor selection?` (default *true*)  
+
+Can player select own Actor in room?
+
+![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/19.png)  
+
+Parameter `Player Name for Actor` (default *Instead Nickname*)  
+
+Show player network name instead Actor name or nickname?  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/17.png)  
+
+***
+
+
+### Multiplayer Settings
+
+Parameter `Wait Map Transfer?`   (default if *false*)  
+
+If you set to *true*, players **can't be same time on different maps**. When one player change (transfer to) map he will wait (and sees loading indicator) until another players not transferred on same map (manually or via [shared event](https://github.com/KageDesu/Alpha-NET-Z/wiki/Shared-Events), depends on your game design). **Use responsibly** this parameter only if you know what you do. This can be useful if you create cooperative game with lot of cutscenes or players always should be on same map in your game  
+
+
+***
+
+
+### Multiplayer Game
+
+Parameter `Global Data`
+
+Allows you set variables and switches that **be shared between all players**. When any player (client) change value of any of this variable or switch, changes automatically will be synchronize between all players. You don't need manually sync changes via [event command options](https://github.com/KageDesu/Alpha-NET-Z/wiki/Event-Command-Options)  
+
