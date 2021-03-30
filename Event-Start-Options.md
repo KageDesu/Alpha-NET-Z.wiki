@@ -1,4 +1,4 @@
-⚠️ **Information actual for version 0.2 and above**  
+⚠️ **Information actual for version 0.3 and above**  
 
 If you want that certain event can be started only by certain player, actor or game master, you can setup event starting rules (options) using `Event Options` plugin command _(MZ only)_ or special comment command _(MZ and MV)_.
 
