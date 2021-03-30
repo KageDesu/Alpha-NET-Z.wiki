@@ -1,8 +1,8 @@
 ### Welcome
 
-What is this plugin and what can it do? -> Read [F.A.Q]()
+What is this plugin and what can it do? -> Read [F.A.Q](https://github.com/KageDesu/Alpha-NET-Z/wiki/F.A.Q)
 
-Plugin still in 🅱️ Beta state, so it's have [known issues]()
+Plugin still in 🅱️ Beta state, so it's have [known issues](https://github.com/KageDesu/Alpha-NET-Z/wiki/Known-issues)
 
 
 ### Get started
