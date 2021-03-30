@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.2 and above
+⚠️ Information actual for version 0.3 and above
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/13.png)
 
