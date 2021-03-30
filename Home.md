@@ -33,6 +33,6 @@ How manage battles in multiplayer game -> [read this](https://github.com/KageDes
 
 ### Feature of plugin
 
-Want to know the development plans? -> [here is some](https://github.com/KageDesu/Alpha-NET-Z/wiki/TODO-List)
+Want to know the development plans? -> [here is some](https://github.com/KageDesu/Alpha-NET-Z/wiki/Features-list)
 
 👍 If you like this plugin and want create astonish multiplayer game in RPG Maker, please [support author](https://www.patreon.com/KageDesu)
