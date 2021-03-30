@@ -3,13 +3,15 @@ This is list some features that I plan to implement in plugin in future.
 ❌ - not available yet  
 ✔️ - already implemented  
 
-### Lobby
+### Network
 
 | Name | Available now |
 | --- | --- |
 | Create and join rooms| ✔️ |
 | Private rooms | ❌ |
 | Chat in room | ❌ |
+| Join to already started game | ❌ |
+| Keep game alive if room host is disconnected | ❌ |
 
 ### Players
 
@@ -36,3 +38,7 @@ This is list some features that I plan to implement in plugin in future.
 | PvP | ❌  |
 | PvE | ❌  |
 
+### Game
+| Name | Available now |
+| --- | --- |
+| Save and Load | ❌ |
