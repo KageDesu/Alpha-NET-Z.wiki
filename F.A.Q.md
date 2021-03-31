@@ -52,6 +52,10 @@
 
 - Yes, read about [shared events](https://github.com/KageDesu/Alpha-NET-Z/wiki/Shared-Events)  
 
+**How I can start two game clients to test my game by own?**
+
+- See this [YouTube guide](https://youtu.be/33WYYqYuIUE)
+
 **I have more questions!**
 
 - Welcome to [Discord server](https://kdworkshop.net/discord-server/)  
