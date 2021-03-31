@@ -42,3 +42,13 @@ This is list some features that I plan to implement in plugin in future.
 | Name | Available now |
 | --- | --- |
 | Save and Load | ❌ |
+
+### Plugins Compatibility
+| Name | Supported now |
+| --- | --- |
+| Alpha ABS Z | ❌ |
+| [Pocket Events](https://kdworkshop.net/plugins/pocket-events/) | ❌ |
+| [Map Inventory](https://kdworkshop.net/plugins/map-inventory/) | ❌ |
+| [AnimaX](https://kdworkshop.net/plugins/animax/) | ❌ |
+
+
