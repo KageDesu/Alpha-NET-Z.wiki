@@ -21,8 +21,7 @@ In Plugin Manager:
 
 Any VisuMZ plugin should be above Alpha NET Z plugins group  
 
-PIC_10
-
+![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/10.png)
 
 
  
