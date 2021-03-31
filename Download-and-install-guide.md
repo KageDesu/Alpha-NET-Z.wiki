@@ -3,7 +3,7 @@
 
 ### Download plugin  
 
-...soon...
+[Private Beta 0.3](https://www.patreon.com/posts/alpha-net-z-beta-49431377)
 
 ### Install plugin   
 
