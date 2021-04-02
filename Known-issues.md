@@ -12,3 +12,5 @@
 - Battle troop events not works  
 - No battle start message
 - Battle result (rewards) is separate for all players  
+- After you click on input field in Network menu, then you can't control your character by mouse in game  
+
