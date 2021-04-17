@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.3 and above  
+⚠️ Information actual for version 0.4 and above  
 ⚠️ With plugin updates some this this limitations and issues will be gone (will get fixed)    
 
 
@@ -12,5 +12,4 @@
 - Battle troop events not works  
 - No battle start message
 - Battle result (rewards) is separate for all players  
-- After you click on input field in Network menu, then you can't control your character by mouse in game  
 
