@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.3 and above
+⚠️ Information actual for version 0.4 and above
 
 **Battle Processing** event command by default always starts local battle for one player only.  
 For allow another players join battle you should create **Shared battle**. You can start same battle (local or shared) for all player on map in same time by using [Event Command Options](https://github.com/KageDesu/Alpha-NET-Z/wiki/Event-Command-Options)  
