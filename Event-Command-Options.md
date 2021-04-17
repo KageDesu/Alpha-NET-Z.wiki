@@ -1,4 +1,4 @@
-⚠️ **Information actual for version 0.2 and above**  
+⚠️ **Information actual for version 0.3 and above**  
 
 If you want that certain event command (line) can be **executed** only for certain player (don't matter who starts event), actor or game master, you can setup event command starting rules (options) using `Command Options` plugin command _(MZ only)_ or special comment command _(MZ and MV)_.  
 
