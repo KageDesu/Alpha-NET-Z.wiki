@@ -12,4 +12,3 @@
 - Battle troop events not works  
 - No battle start message
 - Battle result (rewards) is separate for all players  
-
