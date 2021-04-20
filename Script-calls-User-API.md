@@ -1,3 +1,5 @@
+⚠️ Information actual for version 0.4 and above  
+
 ### Script calls
 
 Network game state and information:  
