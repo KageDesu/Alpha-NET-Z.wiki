@@ -8,7 +8,7 @@ _If plugin won't works with ALpha NET Z, try change order in Plugin Manager (bel
 
 
 ### My plugins compatibility list
-| Name | Supported now | Will Be Supported in future
+| Name | Supported now | Will be supported in future
 | --- | --- | --- |
 | Alpha ABS Z | ❌ | ✔️ |
 | [Alpha ABS (MV)](https://kdworkshop.net/plugins/alpha-abs/) | ❌ | ❌ |
