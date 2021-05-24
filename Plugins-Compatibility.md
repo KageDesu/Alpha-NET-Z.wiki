@@ -15,7 +15,7 @@ _If plugin won't works with ALpha NET Z, try change order in Plugin Manager (bel
 | [Pocket Events](https://kdworkshop.net/plugins/pocket-events/) | ❌ | ✔️ |
 | [Map Inventory](https://kdworkshop.net/plugins/map-inventory/) | ❌ | ✔️ |
 | [AnimaX](https://kdworkshop.net/plugins/animax/) | ❌ | ✔️ |
-| [Visual Choices](https://kdworkshop.net/plugins/visual-choices/) | ❌ | ✔️ |
+| [Visual Choices](https://kdworkshop.net/plugins/visual-choices/) | ✔️ | ➖ |
 | [VPlayer](https://kdworkshop.net/plugins/vplayer/) | ✔️ | ➖  |
 | [Mobile Controls](https://kdworkshop.net/plugins/vplayer/) | ✔️ | ➖ |
 | [Help in Messages](https://kdworkshop.net/plugins/help-in-messages/) | ✔️ | ➖ |
