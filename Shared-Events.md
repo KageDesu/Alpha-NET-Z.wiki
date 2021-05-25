@@ -23,11 +23,24 @@ When player start **Shared event** he can cancel waiting another players (<kbd>E
 ***
 
 
-### Certain command line in event synchronization  
+### Event certain command line synchronization  
 
 For wait (synchronize) all players on same position (line) in event, use comment: `N wait` before event command  
 
 ![](https://raw.githubusercontent.com/KageDesu/TestRepo/master/netzwiki/22.png)
+
+### Choices in shared event
+
+By default in **Show Choices** event command all players can make own choice. Use responsibly, can break event commands line synchronization.
+
+![](https://raw.githubusercontent.com/KageDesu/TestRepo/master/netzwiki/25.png)
+
+If you want that only one player *(event master, who starts shared event)* can make choice, you should put comment command `N choicesForMaster` before **Show Choices**  
+
+![](https://raw.githubusercontent.com/KageDesu/TestRepo/master/netzwiki/244.png)
+
+
+This is better if after choice you want keep synchronized event execution with `N wait`  
 
 ***
 
