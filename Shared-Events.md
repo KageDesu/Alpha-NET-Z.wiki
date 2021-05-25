@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.4 and above  
+⚠️ Information actual for version 0.5 and above  
 
 **Shared events** - it's *global events* that's starts for all players (on same map) in same time. This events is good for creating cutscenes.  
 
