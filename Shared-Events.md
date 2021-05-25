@@ -37,7 +37,7 @@ By default in **Show Choices** event command all players can make own choice. Us
 
 If you want that only one player *(event master, who starts shared event)* can make choice, you should put comment command `N choicesForMaster` before **Show Choices**  
 
-![](https://raw.githubusercontent.com/KageDesu/TestRepo/master/netzwiki/244.png)
+![](https://raw.githubusercontent.com/KageDesu/TestRepo/master/netzwiki/24.png)
 
 
 This is better if after choice you want keep synchronized event execution with `N wait`  
