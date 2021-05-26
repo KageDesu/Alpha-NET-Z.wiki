@@ -5,10 +5,10 @@
 For enter in multiplayer, select "Network" in title menu  
 
 **Network menu:**  
--Create room  
--Join Room  
--Join Random Room  
--Settings  
+>Create room  
+>Join Room  
+>Join Random Room  
+>Settings  
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/14.png)
 
