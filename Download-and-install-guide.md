@@ -3,7 +3,7 @@
 
 ### Download plugin  
 
-[Private Beta 0.3](https://www.patreon.com/posts/alpha-net-z-beta-49431377)
+[Public Beta 0.5](https://kdworkshop.net/plugins/alpha-net-z/)
 
 ### Install plugin   
 
