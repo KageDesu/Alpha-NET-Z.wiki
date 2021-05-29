@@ -3,7 +3,7 @@
 
 ### Download plugin  
 
-[Public Beta 0.5](https://kdworkshop.net/plugins/alpha-net-z/)
+[From official webpage](https://kdworkshop.net/plugins/alpha-net-z/)
 
 ### Install plugin   
 
