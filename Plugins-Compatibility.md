@@ -13,7 +13,7 @@ _If plugin won't works with ALpha NET Z, try change order in Plugin Manager (bel
 | Alpha ABS Z | ❌ | ✔️ |
 | [Alpha ABS (MV)](https://kdworkshop.net/plugins/alpha-abs/) | ❌ | ❌ |
 | [Pocket Events](https://kdworkshop.net/plugins/pocket-events/) | ❌ | ✔️ |
-| [Map Inventory](https://kdworkshop.net/plugins/map-inventory/) | ❌ | ✔️ |
+| [Map Inventory](https://kdworkshop.net/plugins/map-inventory/) | ✔️ | ✔️ |
 | [AnimaX](https://kdworkshop.net/plugins/animax/) | ❌ | ✔️ |
 | [Visual Choices](https://kdworkshop.net/plugins/visual-choices/) | ✔️ | ➖ |
 | [VPlayer](https://kdworkshop.net/plugins/vplayer/) | ✔️ | ➖  |
