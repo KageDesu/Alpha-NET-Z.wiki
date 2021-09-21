@@ -2,6 +2,8 @@
 
 **Alpha NET Z** have good (but not 100%) compatibility with VisuStella plugins
 
+Better if Alpha NET Z plugin (and Alpha_Core) will be **BELOW** VisuStella plugins  
+
 ⚠️ **Any plugin required testing with Alpha NET Z**
 
 _If plugin won't works with ALpha NET Z, try change order in Plugin Manager (below or above of Alpha NET Z plugin)_  
