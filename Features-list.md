@@ -1,3 +1,5 @@
+⚠️ Information actual for version 0.6 and above  
+
 This is list some features that I plan to implement in plugin in future.
 
 ❌ - not available yet  
