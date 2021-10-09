@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.4 and above  
+⚠️ Information actual for version 0.6 and above  
 ⚠️ With plugin updates some this this limitations and issues will be gone (will get fixed)    
 
 
