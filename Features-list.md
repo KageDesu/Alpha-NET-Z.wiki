@@ -17,7 +17,7 @@ This is list some features that I plan to implement in plugin in future.
 
 | Name | Available now |
 | --- | --- |
-| Chat in game | ❌ |
+| Chat in game | ✔️ |
 | Trade between players | ❌ |
 | Interaction Menu | ❌ |
 | Party Up | ❌ |
@@ -41,7 +41,7 @@ This is list some features that I plan to implement in plugin in future.
 ### Game
 | Name | Available now |
 | --- | --- |
-| Save and Load | ❌ |
+| Save and Load | ✔️ |
 
 
 
