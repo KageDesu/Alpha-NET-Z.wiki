@@ -36,6 +36,8 @@ _Click on window header and hold until window will be transparent, then you can 
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/ANETZWiki/NETZ_6_ChatDragging.gif)
 
+⚠️ Chat not have scrolling  
+
 ***
 
 ### Control chat in game via Script Calls
