@@ -5,7 +5,6 @@
 ## Some known issues and plugin limitations 
 
 - If host (player who created a game room) is disconnect from server (or close game) all player in room (game) will be disconnected too.  
-- Save (load) game function is disabled (not working)  
 - Ready button not working in room  
 - Escape chance from battle is always 100%  
 - VisuMZ BattleCore (YEP Battle Core) side view battle animations work only for battle master  
