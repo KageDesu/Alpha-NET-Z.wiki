@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.5 and above  
+⚠️ Information actual for version 0.6 and above  
 
 **Alpha NET Z** have good (but not 100%) compatibility with VisuStella plugins
 
@@ -15,7 +15,8 @@ _If plugin won't works with ALpha NET Z, try change order in Plugin Manager (bel
 | Alpha ABS Z | ❌ | ✔️ |
 | [Alpha ABS (MV)](https://kdworkshop.net/plugins/alpha-abs/) | ❌ | ❌ |
 | [Pocket Events](https://kdworkshop.net/plugins/pocket-events/) | ❌ | ✔️ |
-| [Map Inventory](https://kdworkshop.net/plugins/map-inventory/) | ✔️ | ✔️ |
+| [Map Inventory](https://kdworkshop.net/plugins/map-inventory/) | ✔️ | ➖ |
+| [Simple Quests System](https://kdworkshop.net/plugins/simple-quests-system/) | ✔️ | ➖ |
 | [AnimaX](https://kdworkshop.net/plugins/animax/) | ❌ | ✔️ |
 | [Visual Choices](https://kdworkshop.net/plugins/visual-choices/) | ✔️ | ➖ |
 | [VPlayer](https://kdworkshop.net/plugins/vplayer/) | ✔️ | ➖  |
