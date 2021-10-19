@@ -1,6 +1,3 @@
-⚠️ This guide relative to Alpha NET Z Patreon private build  
-
-
 ### Download plugin  
 
 [From official webpage](https://kdworkshop.net/plugins/alpha-net-z/)
