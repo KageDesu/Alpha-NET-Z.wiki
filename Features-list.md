@@ -9,7 +9,7 @@ This is list some features that I plan to implement in plugin in future.
 
 | Name | Available now |
 | --- | --- |
-| Create and join rooms| ✔️ |
+| [Create and join rooms](https://github.com/KageDesu/Alpha-NET-Z/wiki/Connection-and-Rooms) | ✔️ |
 | Private rooms | ❌ |
 | Chat in room | ❌ |
 | Join to already started game | ❌ |
@@ -19,7 +19,7 @@ This is list some features that I plan to implement in plugin in future.
 
 | Name | Available now |
 | --- | --- |
-| Chat in game | ✔️ |
+| [Chat in game](https://github.com/KageDesu/Alpha-NET-Z/wiki/In-Game-Chat) | ✔️ |
 | Trade between players | ❌ |
 | Interaction Menu | ❌ |
 | Party Up | ❌ |
@@ -29,7 +29,7 @@ This is list some features that I plan to implement in plugin in future.
 | Name | Available now |
 | --- | --- |
 | PvP | ❌ |
-| PvE | ✔️ |
+| [PvE](https://github.com/KageDesu/Alpha-NET-Z/wiki/Battles-guide) | ✔️ |
 | Party vs Party (PvP) | ❌ |
 | Join \ Leave PvE battle | ✔️ |
 
@@ -43,7 +43,7 @@ This is list some features that I plan to implement in plugin in future.
 ### Game
 | Name | Available now |
 | --- | --- |
-| Save and Load | ✔️ |
+| [Save and Load](https://github.com/KageDesu/Alpha-NET-Z/wiki/Save-and-Load-Game) | ✔️ |
 
 
 
