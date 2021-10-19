@@ -38,7 +38,7 @@
 
 **I want use plugin in my commercial game**
 
-- You should buy commercial license _(more info later)_
+- You should buy commercial license [here](https://ko-fi.com/s/f892ac735c)
 
 **What is Alpha NET Z PRO?**
 
