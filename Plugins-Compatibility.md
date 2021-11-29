@@ -14,14 +14,15 @@ _If plugin won't works with ALpha NET Z, try change order in Plugin Manager (bel
 | --- | --- | --- |
 | Alpha ABS Z | ❌ | ✔️ |
 | [Alpha ABS (MV)](https://kdworkshop.net/plugins/alpha-abs/) | ❌ | ❌ |
-| [Pocket Events](https://kdworkshop.net/plugins/pocket-events/) | ❌ | ✔️ |
+| [Pocket Events](https://kdworkshop.net/plugins/pocket-events/) | ✔️ | ➖ |
 | [Map Inventory](https://kdworkshop.net/plugins/map-inventory/) | ✔️ | ➖ |
 | [Simple Quests System](https://kdworkshop.net/plugins/simple-quests-system/) | ✔️ | ➖ |
-| [AnimaX](https://kdworkshop.net/plugins/animax/) | ❌ | ✔️ |
+| [AnimaX](https://kdworkshop.net/plugins/animax/) | ✔️ | ➖ |
 | [Visual Choices](https://kdworkshop.net/plugins/visual-choices/) | ✔️ | ➖ |
 | [VPlayer](https://kdworkshop.net/plugins/vplayer/) | ✔️ | ➖  |
 | [Mobile Controls](https://kdworkshop.net/plugins/vplayer/) | ✔️ | ➖ |
 | [Help in Messages](https://kdworkshop.net/plugins/help-in-messages/) | ✔️ | ➖ |
+| [Fog of War](https://kdworkshop.net/plugins/fog-of-war/) | ❌ | ✔️ |
 | [ATBS](https://kdworkshop.net/plugins/atbs/) | ❌ | ❌ |
 
 
