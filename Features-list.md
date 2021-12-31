@@ -37,7 +37,7 @@ This is list some features that I plan to implement in plugin in future.
 
 | Name | Available now |
 | --- | --- |
-| PvP | ❌  |
+| PvP | ✔️  |
 | PvE | ❌  |
 
 ### Game
