@@ -4,12 +4,18 @@
 
 Parameter `Connection`
 
-![](https://github.com/KageDesu/TestRepo/blob/master/netzwiki/15.png)  
+![](https://github.com/KageDesu/TestRepo/blob/master/ANETZWiki/NETZ_newConnectionViaAnetglobal.png)  
 
-If you don't have own dedicated server, don't change this parameter. Default IP is 195.161.41.20 - it's public ANET dedicated server  
+If you don't have own dedicated server, don't change this parameter. Default IP is `anetzglobal.ru` - it's public ANET dedicated server  
 
 If you start dedicated server, you can choose *localhost* from list or type your IP. Also type your Port, if you using another one. Default port is 3034
 
+#### For using HTTPS connection
+
+1. Set option `Is HTTPS (SSL)` to `true`
+2. Change port to `3035`
+
+![](https://github.com/KageDesu/TestRepo/blob/master/ANETZWiki/NETZ_httpsConnection.png)  
 
 ***
 
