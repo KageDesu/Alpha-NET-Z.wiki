@@ -43,6 +43,8 @@ nAPI.getPlayerInfo("playerName", "actorName", "Reid"); // returns string "Player
 * nAPI.getPlayerCharacter(byField, value)  
 _(return `NETCharacter` (inhereted from Game_Character))_
 
+***
+
 ⚠️ Examples you can find in **Demo Project**, map `nAPI (script calls)`
 
 ***
