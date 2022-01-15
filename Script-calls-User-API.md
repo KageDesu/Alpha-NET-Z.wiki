@@ -1,6 +1,13 @@
-⚠️ Information actual for version 0.4 and above  
+⚠️ Information actual for version 0.7 and above  
 
 ### Script calls
+
+System:
+
+* nAPI.startNetworkGameScene()  - starts network game scene (network menu)  
+_Use this script call if you have custom Title Scene or custom main menu_
+
+***
 
 Network game state and information:  
 
@@ -18,6 +25,23 @@ Show different alerts and messages to players:
 * nAPI.showRedAlert(text)
 * nAPI.showInfoMessage(text, subText)
 * nAPI.hideInfoMessage()
+
+***
+
+For developers:
+* nAPI.getPlayerInfo(field, byField, value)  
+`field, byField: actor, actorId, netId, actorName, playerName, playerIndex, info`
+_(return `field`)_
+
+_Example:_
+```js
+nAPI.getPlayerInfo("actorId", "playerName", "Player 333"); // returns integer Actor ID
+nAPI.getPlayerInfo("playerName", "actorName", "Reid"); // returns string "Player 333"
+
+```
+
+* nAPI.getPlayerCharacter(byField, value)  
+_(return `NETCharacter` (inhereted from Game_Character))_
 
 ⚠️ Examples you can find in **Demo Project**, map `nAPI (script calls)`
 
