@@ -30,7 +30,7 @@ Show different alerts and messages to players:
 
 For developers:
 * nAPI.getPlayerInfo(field, byField, value)  
-`field, byField: actor, actorId, netId, actorName, playerName, playerIndex, info`
+`field, byField: actor, actorId, netId, actorName, playerName, playerIndex, info`  
 _(return `field`)_
 
 _Example:_
