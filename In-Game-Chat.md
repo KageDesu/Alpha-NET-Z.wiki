@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.6 and above  
+⚠️ Information actual for version 0.7 and above  
 ⚠️ Only `Alpha NET Z PRO` feature
 
 ### Activate In-Game Chat
@@ -16,9 +16,11 @@ See Plugin Parameter `In-Game Chat?`
 
 ### Using chat in game
 
-For open\close or write message use keys from Plugin Parameters: `Chat Key`, `Say Key`
+For open\close or write message use keys from Plugin Parameters: `Chat Key`, `Say Key`  
 
 When you press `Say Key` will be opened new scene with text input field
+
+Since version 0.7 you can click (touch) on chat window to open text input field scene    
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/ANETZWiki/Chat%20Input.png)
 
