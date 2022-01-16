@@ -38,4 +38,3 @@ Default and Used command have a set of options, see command parameters
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/ANETZWiki/NETZ_customCommandPP2.png)
 
-***
