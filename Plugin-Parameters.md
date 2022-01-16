@@ -1,6 +1,6 @@
 ⚠️ Information actual for version 0.7 and above
 
-### Main
+### Main (connection)
 
 Parameter `Connection`
 
