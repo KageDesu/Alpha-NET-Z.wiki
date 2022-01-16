@@ -45,10 +45,17 @@ Show player network name instead Actor name or nickname?
 
 ### Multiplayer Settings
 
-Parameter `Wait Map Transfer?`   (default if *false*)  
+Parameter `Wait Map Transfer?`   (default is *false*)  
 
 If you set to *true*, players **can't be same time on different maps**. When one player change (transfer to) map he will wait (and sees loading indicator) until another players not transferred on same map (manually or via [shared event](https://github.com/KageDesu/Alpha-NET-Z/wiki/Shared-Events), depends on your game design). **Use responsibly** this parameter only if you know what you do. This can be useful if you create cooperative game with lot of cutscenes or players always should be on same map in your game  
 
+Parameter `Is show network icons?` (default is *true*)
+
+![](https://github.com/KageDesu/TestRepo/blob/master/ANETZWiki/NETZ_showneticonsPP.png)
+
+If *true* you will see special states icons (in menu, in chat, in trade, in battle, ect) above another players.
+
+You can edit icons by editing 📁 `img\Alpha\PlayerStateIcons.png` file  
 
 ***
 
