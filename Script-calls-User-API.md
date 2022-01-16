@@ -1,15 +1,15 @@
 ⚠️ Information actual for version 0.7 and above  
 
-### Script calls
+## Script calls
 
-System:
+### System
 
 * nAPI.startNetworkGameScene()  - starts network game scene (network menu)  
 _Use this script call if you have custom Title Scene or custom main menu_
 
 ***
 
-Network game state and information:  
+### Network game state and information
 
 * nAPI.isNetworkGame() - is current game in multiplayer?
 * nAPI.myPlayerIndex() - client index (in room), host always 1
@@ -19,7 +19,7 @@ Network game state and information:
 
 ***
 
-Show different alerts and messages to players:  
+### Show different alerts and messages to players
 
 * nAPI.showGreenAlert(text)
 * nAPI.showRedAlert(text)
@@ -28,7 +28,7 @@ Show different alerts and messages to players:
 
 ***
 
-For developers:
+### For developers
 * nAPI.getPlayerInfo(field, byField, value)  
 `field, byField: actor, actorId, netId, actorName, playerName, playerIndex, info`  
 _(return `field`)_
@@ -49,7 +49,7 @@ _(return `NETCharacter` (inhereted from Game_Character))_
 
 ***
 
-### Create own commands to server in game
+## Create own commands to server in game
 
 You can define your custom server commands and send them to all players. When players received your command, game will start common event that you can specify for each custom command.
 
@@ -60,7 +60,7 @@ You can define your custom server commands and send them to all players. When pl
 
 ***
 
-### Create own commands to server in code (for plugin developers)
+## Create own commands to server in code (for plugin developers)
 
 Example code:
 
