@@ -38,3 +38,25 @@ Default and Used command have a set of options, see command parameters
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/ANETZWiki/NETZ_customCommandPP2.png)
 
+***
+
+### Script calls for default commands
+
+You can call default player menu commands using script call: `nAPI.callPlayerMenuAction(ACTION, ACTOR_ID)`  
+
+Where:  
+* `ACTION` - one of default action (constants) 
+> trade  
+> follow  
+> status  
+
+* `ACTOR_ID` - another player (to trade with) actor Id 
+
+_You can get another player Actor ID also by [nAPI script calls](https://github.com/KageDesu/Alpha-NET-Z/wiki/Script-calls-User-API#for-developers)_
+
+Example:
+```js
+nAPI.callPlayerMenuAction('trade', 1); // Starts trade with player who selected Reid (ID == 1)
+nAPI.callPlayerMenuAction('follow', 2); // Starts follow player who selected Priscilla (ID == 2)
+```
+
