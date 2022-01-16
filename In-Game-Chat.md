@@ -20,9 +20,13 @@ For open\close or write message use keys from Plugin Parameters: `Chat Key`, `Sa
 
 When you press `Say Key` will be opened new scene with text input field
 
+![](https://github.com/KageDesu/TestRepo/blob/master/ANETZWiki/Chat%20Input.png)
+
 Since version 0.7 you can click (touch) on chat window to open text input field scene    
 
-![](https://github.com/KageDesu/TestRepo/blob/master/ANETZWiki/Chat%20Input.png)
+You can disable this option by editing plugin parameter `Click to Say`  
+![](https://github.com/KageDesu/TestRepo/blob/master/ANETZWiki/NETZ_chatClickPP.png)
+
 
 You can select channel before send message:
 - `All` - message will be sended to all players
