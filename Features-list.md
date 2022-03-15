@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.6 and above  
+⚠️ Information actual for version 0.7 and above  
 
 This is list some features that I plan to implement in plugin in future.
 
@@ -20,8 +20,8 @@ This is list some features that I plan to implement in plugin in future.
 | Name | Available now |
 | --- | --- |
 | [Chat in game](https://github.com/KageDesu/Alpha-NET-Z/wiki/In-Game-Chat) | ✔️ |
-| Trade between players | ❌ |
-| Interaction Menu | ❌ |
+| Trade between players | ✔️ |
+| Interaction Menu | ✔️ |
 | Party Up | ❌ |
 
 ### Default battle system
