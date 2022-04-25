@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.7 and above  
+⚠️ Information actual for version 0.7.6 and above  
 
 This is list some features that I plan to implement in plugin in future.
 
