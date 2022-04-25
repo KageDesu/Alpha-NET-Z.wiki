@@ -12,7 +12,7 @@ This is list some features that I plan to implement in plugin in future.
 | [Create and join rooms](https://github.com/KageDesu/Alpha-NET-Z/wiki/Connection-and-Rooms) | ✔️ |
 | Private rooms | ❌ |
 | Chat in room | ❌ |
-| Join to already started game | ❌ |
+| Join to already started game | ✔️ |
 | Keep game alive if room host is disconnected | ❌ |
 
 ### Players
