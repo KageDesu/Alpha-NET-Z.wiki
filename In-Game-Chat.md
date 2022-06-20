@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.7 and above  
+⚠️ Information actual for version 0.8 and above  
 ⚠️ Only `Alpha NET Z PRO` feature
 
 ### Activate In-Game Chat
@@ -9,8 +9,8 @@ See Plugin Parameter `In-Game Chat?`
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/ANETZWiki/Chat%20PP.png)
 
-⚠️ _Chat will be have more options and parameter (visual configuration) with future updates_
-
+You can change chat and messages visual setting in Plugin Parameters  
+![ANETZ_PP_newChatPP](https://user-images.githubusercontent.com/17162746/174690218-6a87bc1f-cf18-48b0-a234-71645fa22e7d.png)
 
 ***
 
@@ -65,3 +65,26 @@ _In Demo Project, on map ID 12  `nAPI (script calls)` you can find Event (ID 5) 
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/ANETZWiki/Chat%20example.png)
 
+***
+
+### Emotions
+
+Activate `Emotions` in Plugin Parameter `Messages Settings`  
+
+![Chat_emotionsON](https://user-images.githubusercontent.com/17162746/174690440-809b6f3b-3c14-4d7c-b7c4-5949e55505e3.png)
+
+For playing emotion animation, use special **code-symbol** in chate message  
+
+![](https://github.com/KageDesu/TestRepo/blob/master/ChatMotion.GIF)
+
+**List of emotions:**  
+* :!
+* :?
+* :song
+* :love 
+* :angry
+* :drop
+* :conf
+* :...
+* :idea
+* :zzz
