@@ -6,6 +6,7 @@
 
 Copy next files and folders from `Demo Project` to your project:
 - file css\anet.css
+- file css\anet_chat.css
 - 📁folder img\Alpha
 - js\plugins\Alpha_NETZ.js
 
