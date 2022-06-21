@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.7 and above
+⚠️ Information actual for version 0.8 and above
 
 ### Main (connection)
 
@@ -19,6 +19,20 @@ If you start dedicated server, you can choose *localhost* from list or type your
 
 ***
 
+### Game ID
+
+![ANETZ_CustomIDPP](https://user-images.githubusercontent.com/17162746/174848995-1d4fa5be-885a-48a3-8c5f-0ff884402160.png)
+
+Whether the player will be able to connect to your game or not is determined by the Game ID parameter. if it is the same, then the player can enter the room, if not, then not.
+
+The plugin uses default Game ID from System settings. (Database -> System 2)
+
+![MZ_GameID](https://user-images.githubusercontent.com/17162746/174848964-ea9d9f5a-14ba-4a25-905b-4301f7b5cd73.png)
+
+⚠️ But if you using RPG Maker MV or want deploy your game i recommend setup unique game ID for your game in Plugin Parameter
+`Custom Game ID` and set `Use Custom Game ID` to `true`  
+
+***
 
 ### Players Settings
 
@@ -56,6 +70,18 @@ Parameter `Is show network icons?` (default is *true*)
 If *true* you will see special states icons (in menu, in chat, in trade, in battle, ect) above another players.
 
 You can edit icons by editing 📁 `img\Alpha\PlayerStateIcons.png` file  
+
+Parameter `Is Check Ready?`
+
+![ANETZ_PP_CheckReady](https://user-images.githubusercontent.com/17162746/174849471-e737dd79-f9af-45dd-a820-a27c8fa3f8a2.png)
+
+If *true* each player should click `Ready` button before host can starts game room.
+
+Parameter `Is Encounters is Global?`
+
+![ANETZ_PP_MapEncounters](https://user-images.githubusercontent.com/17162746/174849721-179db841-9591-4fb6-9de7-c1efb7db1fcb.png)
+
+If *true* Map Encounters battles will starts for all players on same map. _(player should be outside event process and on Map Scene)_
 
 ***
 
