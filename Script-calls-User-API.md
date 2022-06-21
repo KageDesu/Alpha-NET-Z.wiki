@@ -28,6 +28,19 @@ _Use this script call if you have custom Title Scene or custom main menu_
 
 ***
 
+### Conditions in Events
+
+
+* nAPI.getEventParticipant(field)  
+_return true or false_
+
+Using for checking who right now execute current event
+
+Example:  
+![2022-06-21_19-27-40](https://user-images.githubusercontent.com/17162746/174850348-1485d861-1b4a-4c1b-97a4-a1aa415ad76d.png)
+
+***
+
 ### For developers
 * nAPI.getPlayerInfo(field, byField, value)  
 `field, byField: actor, actorId, netId, actorName, playerName, playerIndex, info`  
