@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.7 and above  
+⚠️ Information actual for version 0.8 and above  
 
 ## Script calls
 
