@@ -7,6 +7,8 @@
 * nAPI.startNetworkGameScene()  - starts network game scene (network menu)  
 _Use this script call if you have custom Title Scene or custom main menu_
 
+* nAPI.ID() - return current game unique ID  
+
 ***
 
 ### Network game state and information
