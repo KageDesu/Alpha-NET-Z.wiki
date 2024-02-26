@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8 and above  
+⚠️ Information actual for version 0.8.2 and above  
 
 ## Script calls
 
@@ -8,6 +8,8 @@
 _Use this script call if you have custom Title Scene or custom main menu_
 
 * nAPI.ID() - return current game unique ID  
+
+* nAPI.setWaitWhenTransfer(true|false) - same as plugin parameter [Wait Map Transfer?](https://github.com/KageDesu/Alpha-NET-Z/wiki/Plugin-Parameters#multiplayer-settings), but you can change it dynamically durting game.
 
 ***
 
@@ -56,7 +58,23 @@ nAPI.getPlayerInfo("playerName", "actorName", "Reid"); // returns string "Player
 ```
 
 * nAPI.getPlayerCharacter(byField, value)  
-_(return `NETCharacter` (inhereted from Game_Character))_
+_(return `NETCharacter` (inhereted from Game_Character))_  
+
+***
+
+* nAPI.setupAutoSyncPropertyForCharacter("fieldName", true|false); - register the character (Game_CharacterBase class) field for auto-synchronization over the network.  
+
+* nAPI.setupAutoSyncPropertyForBattler("fieldName", true|false); - register the battler (Game_BattlerBase class) field for auto-synchronization over the network.  
+
+_These methods are needed so that you can make auto-synchronization of any additional data (variables, fields) of the character (or actor) if, for example, you use third-party plugins. For example, you are using a plugin that adds a new field (weight) to all characters and you want this variable to synchronize over the network._  
+
+_Example:_
+```js
+nAPI.setupAutoSyncPropertyForCharacter("_characterImage", true); // add field _characterImage for autosynchronization  
+nAPI.setupAutoSyncPropertyForBattler("weight", false); // remove (previously added) field weight from autosynchronizatoin  
+
+```
+
 
 ***
 
