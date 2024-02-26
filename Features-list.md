@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.7.6 and above  
+⚠️ Information actual for version 0.8.2 and above  
 
 This is list some features that I plan to implement in plugin in future.
 
@@ -13,7 +13,7 @@ This is list some features that I plan to implement in plugin in future.
 | Private rooms | ❌ |
 | Chat in room | ❌ |
 | Join to already started game | ✔️ |
-| Keep game alive if room host is disconnected | ❌ |
+| Keep game alive if room host is disconnected | ✔️ |
 
 ### Players
 
@@ -38,7 +38,7 @@ This is list some features that I plan to implement in plugin in future.
 | Name | Available now |
 | --- | --- |
 | PvP | ✔️  |
-| PvE | ❌  |
+| PvE | ✔️  |
 
 ### Game
 | Name | Available now |
