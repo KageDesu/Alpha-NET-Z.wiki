@@ -1,4 +1,4 @@
-⚠️ Information actual for version 0.8 and above
+⚠️ Information actual for version 0.8.2 and above
 
 ### Main (connection)
 
@@ -31,6 +31,15 @@ The plugin uses default Game ID from System settings. (Database -> System 2)
 
 ⚠️ But if you using RPG Maker MV or want deploy your game i recommend setup unique game ID for your game in Plugin Parameter
 `Custom Game ID` and set `Use Custom Game ID` to `true`  
+
+***
+
+### Host
+
+By default, the one who created the room is the host, and if he turns off the game (or the connection with him is lost), the game stops for everyone. If `End when the host is disconnected?` parameter is set to `fasle`, the host will be transferred to another player. (⚠️ Experemental )
+
+![Snag_6cc2b27](https://github.com/KageDesu/Alpha-NET-Z/assets/17162746/bc0dc27e-8a04-4136-907a-84f3939a5d99)
+
 
 ***
 
@@ -91,4 +100,11 @@ If *true* Map Encounters battles will starts for all players on same map. _(play
 Parameter `Global Data`
 
 Allows you set variables and switches that **be shared between all players**. When any player (client) change value of any of this variable or switch, changes automatically will be synchronize between all players. You don't need manually sync changes via [event command options](https://github.com/KageDesu/Alpha-NET-Z/wiki/Event-Command-Options)  
+
+### Network menu option
+
+You can disable `Network` menu option from Title Screen menu by turn OFF parameter `Add Network command`  
+ 
+![Snag_6ce2002](https://github.com/KageDesu/Alpha-NET-Z/assets/17162746/5d30a126-5a4d-4e63-a057-1f875dc692de)
+
 
