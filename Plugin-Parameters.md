@@ -29,14 +29,14 @@ The plugin uses default Game ID from System settings. (Database -> System 2)
 
 ![MZ_GameID](https://user-images.githubusercontent.com/17162746/174848964-ea9d9f5a-14ba-4a25-905b-4301f7b5cd73.png)
 
-⚠️ But if you using RPG Maker MV or want deploy your game i recommend setup unique game ID for your game in Plugin Parameter
+⚠️ But if you using RPG Maker MV or want deploy your game I recommend setup unique game ID for your game in Plugin Parameter
 `Custom Game ID` and set `Use Custom Game ID` to `true`  
 
 ***
 
 ### Host
 
-By default, the one who created the room is the host, and if he turns off the game (or the connection with him is lost), the game stops for everyone. If `End when the host is disconnected?` parameter is set to `fasle`, the host will be transferred to another player. (⚠️ Experemental )
+By default, the one who created the room is the host, and if he turns off the game (or the connection with him is lost), the game stops for everyone. If `End when the host is disconnected?` parameter is set to `false`, the host will be transferred to another player. (⚠️ Experimental )
 
 ![Snag_6cc2b27](https://github.com/KageDesu/Alpha-NET-Z/assets/17162746/bc0dc27e-8a04-4136-907a-84f3939a5d99)
 
